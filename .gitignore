@@ -1,0 +1,31 @@
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Caches de Python, pruebas y notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Variables de entorno con claves reales
+.env
+.env.*
+
+# Bases SQLite que genera el motor al ejecutarse (alertas enviadas y programadas)
+*.db
+*.db-journal
+*.sqlite
+
+# Configuración local de herramientas y del asistente de código
+.claude/
+odd/
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de bloqueo de LibreOffice (se crean al abrir el Excel)
+.~lock.*#

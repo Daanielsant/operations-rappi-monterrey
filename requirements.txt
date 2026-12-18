@@ -1,0 +1,24 @@
+# Módulo 1: análisis y visualizaciones
+pandas==3.1.2
+numpy==2.4.6
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
+
+# Ejecución del notebook desde terminal / exportación de gráficas
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+
+# Módulo 2: clima y polígonos
+requests==2.34.2
+shapely==2.2.0
+
+# Módulo 3: API del agente (n8n la consulta)
+fastapi==0.168.3
+uvicorn==0.58.0
+contextily==1.7.1          # mapa de calles 2D bajo los polígonos de la alerta
+
+# Pruebas
+pytest==9.2.0
+httpx==0.29.0
